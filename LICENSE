@@ -1,4 +1,4 @@
-AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE License (AGPL-NOAI-1.0)
+AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE + NO XAI License (AGPL-NOAI-1.0)
 SPDX-License-Identifier: LicenseRef-AGPL-NOAI-1.0
 
 Copyright (c) 2026 Gris Iscomeback
@@ -13,7 +13,7 @@ the AGPLv3 in Part II remains in full effect.
 
 ======================================================================
 PART I - EXCLUDED PARTIES AND RESERVED RIGHTS
-(NO ANTHROPIC / NO OPENAI / NO ALPHABET-GOOGLE)
+(NO ANTHROPIC / NO OPENAI / NO ALPHABET-GOOGLE / NO XAI-GROK)
 ======================================================================
 
 1. NOTICE AND FLOW-DOWN.
@@ -45,19 +45,22 @@ PART I - EXCLUDED PARTIES AND RESERVED RIGHTS
              and any entity that controls, is controlled by, or is under
              common control with Alphabet Inc. or Google LLC (including
              Google DeepMind);
-       (iv)  any officer, director, employee, contractor, or agent of the
-             entities in (i)-(iii) when acting for, on behalf of, or at
+       (iv)  xAI Corp. (formerly X.AI Corp.), X Corp., their successors
+             and assigns, and any entity that controls, is controlled by,
+             or is under common control with any of them;
+       (v)   any officer, director, employee, contractor, or agent of the
+             entities in (i)-(iv) when acting for, on behalf of, or at
              the direction of those entities;
-       (v)   any crawler, scraper, training pipeline, evaluation harness,
+       (vi)  any crawler, scraper, training pipeline, evaluation harness,
              model, product, service, or automated system owned,
-             operated, or controlled by the entities in (i)-(iii)
+             operated, or controlled by the entities in (i)-(iv)
              (including without limitation Claude, Claude Code,
              ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
              anthropic-ai, ChatGPT, GPT models, OpenAI API, Codex, GPTBot,
              OAI-SearchBot, ChatGPT-User, Gemini, Gemma, Bard, Gemini API,
-             Vertex AI, Google Colab, Googlebot, Google-Extended, and any
-             successor or internal research model) to the extent operating
-             for the benefit of those entities.
+             Vertex AI, Google Colab, Googlebot, Google-Extended, Grok,
+             xAI API, and any successor or internal research model) to the
+             extent operating for the benefit of those entities.
 
        For purposes of this Section 2, "control" means ownership of more
        than 50% of voting interests or the direct power to direct

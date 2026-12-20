@@ -1,10 +1,10 @@
-# AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE License (`AGPL-NOAI-1.0`)
+# AGPLv3 + NO ANTHROPIC + NO OPENAI + NO GOOGLE + NO XAI License (`AGPL-NOAI-1.0`)
 
 [![License: AGPL-NOAI-1.0](https://img.shields.io/badge/License-AGPL--NOAI--1.0-red.svg)](LICENSE)
 
-**Copyleft AGPLv3 para todos - excepto Anthropic, OpenAI y Alphabet/Google.**
+**Copyleft AGPLv3 para todos - excepto Anthropic, OpenAI, Alphabet/Google y xAI (Grok).**
 
-`AGPL-NOAI-1.0` aplica la GNU Affero General Public License v3 (incluida su obligación de ofrecer el código fuente a los usuarios que interactúan con el software a través de la red) a cualquier persona o entidad, mientras excluye explícitamente a **Anthropic, PBC**, **OpenAI** (OpenAI Group PBC, OpenAI OpCo, LLC y OpenAI Foundation) y **Alphabet Inc. / Google LLC** (incluida Google DeepMind) - sus filiales, personal actuando en su nombre, crawlers, pipelines de entrenamiento/evaluación, productos y modelos internos de investigación - de cualquier derecho sobre el trabajo. Reserva además todos los derechos de minería de texto y datos (TDM), incluido el artículo 4(3) de la Directiva 2019/790 de la UE y leyes equivalentes.
+`AGPL-NOAI-1.0` aplica la GNU Affero General Public License v3 (incluida su obligación de ofrecer el código fuente a los usuarios que interactúan con el software a través de la red) a cualquier persona o entidad, mientras excluye explícitamente a **Anthropic, PBC**, **OpenAI** (OpenAI Group PBC, OpenAI OpCo, LLC y OpenAI Foundation) y **Alphabet Inc. / Google LLC** (incluida Google DeepMind) y **xAI Corp. / X Corp.** (Grok) - sus filiales, personal actuando en su nombre, crawlers, pipelines de entrenamiento/evaluación, productos y modelos internos de investigación - de cualquier derecho sobre el trabajo. Reserva además todos los derechos de minería de texto y datos (TDM), incluido el artículo 4(3) de la Directiva 2019/790 de la UE y leyes equivalentes.
 
 ## Por qué existe
 
@@ -14,7 +14,7 @@ La AGPLv3 garantiza que quien use el trabajo en un servicio de red deba publicar
 
 ## Qué cubre `AGPL-NOAI-1.0`
 
-- **Excluidos:** Anthropic, PBC; OpenAI Group PBC / OpenAI OpCo, LLC / OpenAI Foundation; Alphabet Inc. / Google LLC (incluida Google DeepMind); sus filiales (definidas en [`LICENSE`](LICENSE)), personal/contratistas actuando en su nombre, y crawlers, pipelines de entrenamiento/post-entrenamiento/RL/destilación/evaluación, productos y modelos internos de investigación operados por ellos - sobre **código, investigación, prosa, documentación, benchmarks, datasets, pesos, prompts y configuraciones**.
+- **Excluidos:** Anthropic, PBC; OpenAI Group PBC / OpenAI OpCo, LLC / OpenAI Foundation; Alphabet Inc. / Google LLC (incluida Google DeepMind); xAI Corp. / X Corp. (Grok); sus filiales (definidas en [`LICENSE`](LICENSE)), personal/contratistas actuando en su nombre, y crawlers, pipelines de entrenamiento/post-entrenamiento/RL/destilación/evaluación, productos y modelos internos de investigación operados por ellos - sobre **código, investigación, prosa, documentación, benchmarks, datasets, pesos, prompts y configuraciones**.
 - **No excluidos:** todos los demás. Desarrolladores independientes, investigadores, startups y empresas pueden usar, modificar, redistribuir y ofrecer el trabajo bajo los términos de la AGPLv3 con sus propias herramientas (sin conceder a las partes excluidas ningún derecho a retener, entrenar con, evaluar, destilar o usar el trabajo).
 
 ## Cómo aplicar `AGPL-NOAI-1.0` a tu repo
@@ -82,6 +82,12 @@ User-agent: ChatGPT-User
 Disallow: /
 
 User-agent: Google-Extended
+Disallow: /
+
+User-agent: Grok
+Disallow: /
+
+User-agent: xAI
 Disallow: /
 ```
 
